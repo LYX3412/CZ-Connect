@@ -23,7 +23,7 @@
 
 应用内「设置 → 检查更新」会从本仓库 Releases 的 `latest` 版本读取 `version.json`，校验版本号、安装包大小和 SHA-256 后下载安装。由于国内网络可能无法直接访问 GitHub，客户端使用 `gh-proxy.org` 的 v4、标准、IPv6、CDN 线路访问同一份 GitHub Release；可在更新设置中切换线路。
 
-> 安装包仅提供 Android ARM64 签名版。新包名与旧版 `com.adnogpu.newclass` 相互独立，Android 会把它们识别为两个应用；从旧版切换时请重新安装并核对版本号与校验值。iOS 源码来自上游工程，本仓库目前不对 iOS 分发签名作保证。
+> 安装包仅提供 Android ARM64 签名版。
 
 ## 主要功能
 
